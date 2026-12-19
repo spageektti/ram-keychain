@@ -1,0 +1,13 @@
+# FreeCAD backups
+*.FCStd1
+*.FCStd2
+*.FCBak
+*.FCStd.*
+
+# Generated printer files
+*.gcode
+*.bgcode
+
+# Temporary files
+*~
+.DS_Store
