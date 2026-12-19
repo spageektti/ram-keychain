@@ -19,7 +19,7 @@ Compatibility with other RAM modules has not been tested.
 
 ## Files
 
-- [FreeCAD source](cad/ram-keychain.FCStd)
+- [FreeCAD source](cad/RamKeychain.FCStd)
 - [Back frame](stl/back.stl)
 - [Front frame](stl/front.stl)
 
@@ -29,15 +29,16 @@ The original prototype was printed on a Prusa MINI+
 using Prusament PLA Galaxy Black.
 
 | Setting | Value |
-    |---|---|
-    | Layer height | 0.15 mm |
-    | Perimeters | 4 |
-    | Infill | 25% Gyroid |
-    | Supports | None |
-    | Brim | 3 mm |
-    
-    Estimated filament consumption: 8.43 g.
+|---|---|
+| Layer height | 0.15 mm |
+| Perimeters | 4 |
+| Infill | 25% Gyroid |
+| Supports | None |
+| Brim | 3 mm |
 
+
+
+Estimated filament consumption: 8.43 g.
 Estimated printing time: 36 minutes.
 
 ## Assembly
@@ -54,7 +55,7 @@ Fit may vary depending on printer tolerances.
 
 ## License
 
-Copyright (c) 2026 spageektti
+Copyright (c) 2026 Wiktor Perskawiec
 
 The CAD and STL design files are licensed under the
 CERN Open Hardware Licence Version 2 - Permissive
